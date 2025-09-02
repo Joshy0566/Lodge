@@ -1,0 +1,1009 @@
+/* ========= Reset & Base Styles ========= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #fff;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+
+}
+
+/* ========= Section Layout ========= */
+section {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  overflow: hidden;
+  padding: 60px 20px;
+}
+.section-logo {
+  display: block;
+  text-align: center;
+  color: #f4d03f;
+  font-size: 1.8rem;
+  font-weight: bold;
+  text-decoration: none;
+  margin-top: 30px;
+  transition: color 0.3s ease;
+  z-index: 5; /* stays above video background */
+  position: relative; /* for safe layering */
+}
+
+.section-logo:hover {
+  color: #fff;
+}
+
+
+/* ========= Common Background Video Style ========= */
+.bg-video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+}
+
+/* ========= Navigation Bar ========= */
+nav {
+  background-color: #333;
+  padding: 1rem;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+nav li {
+  position: relative;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 10px 15px;
+  display: block;
+  transition: background 0.3s ease;
+}
+nav a:hover {
+  background-color: #444;
+}
+/* Dropdown menu style */
+.dropdown-menu {
+  display: none; /* Hidden by default */
+  position: absolute;
+  background-color: #333;
+  min-width: 180px;
+  top: 100%;
+  left: 0;
+  z-index: 20;
+  flex-direction: column;
+ }
+ .dropdown-menu li {
+  width: 100%;
+}
+
+.dropdown:hover .dropdown-menu {
+  display: block;
+}
+
+.dropdown-menu a {
+  padding: 10px 15px;
+  text-align: left;
+  font-weight: normal;
+}
+.dropdown-menu a:hover {
+  background-color: #444;
+}
+
+
+
+/* ========= Home Section ========= */
+#home .overlay {
+  background: rgba(0, 0, 0, 0.5);
+  padding: 40px;
+  border-radius: 10px;
+}
+
+#home h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+#home p {
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+}
+
+#home .btn {
+  background-color: #f4d03f;
+  color: #000;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+
+#home .btn:hover {
+  background-color: #e1bb14;
+}
+
+/* ========= About Section ========= */
+#about .overlay {
+  background: rgba(0, 0, 0, 0.6);
+  padding: 60px 30px;
+  border-radius: 10px;
+  max-width: 800px;
+}
+
+#about h2 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+
+#about p {
+  font-size: 1.3rem;
+  line-height: 1.8;
+}
+
+/* ========= Rooms Section ========= */
+#rooms .overlay {
+  background: rgba(0, 0, 0, 0.7);
+  padding: 60px 30px;
+  border-radius: 10px;
+  max-width: 1200px;
+  width: 100%;
+}
+
+.rooms-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.room-card {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  padding: 20px;
+  width: 280px;
+  transition: transform 0.3s ease, background 0.3s ease;
+  backdrop-filter: blur(10px);
+}
+
+.room-card:hover {
+  transform: translateY(-5px);
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.room-card img {
+  width: 100%;
+  height: auto;
+  max-height: 180px;
+  border-radius: 8px;
+  object-fit: cover;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+/* ========= Amenities Section ========= */
+#amenities {
+  background: url('image3.jpg') no-repeat center center/cover;
+}
+
+#amenities .overlay {
+  background-color: rgba(0, 0, 0, 0.6); /* Semi-transparent dark background */
+  padding: 40px 60px;
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.7);
+  max-width: 500px;
+}
+
+#amenities h2 {
+  font-size: 2.5em;
+  margin-bottom: 20px;
+  color: #f9c74f;
+  border-bottom: 2px solid #f9c74f;
+  display: inline-block;
+  padding-bottom: 10px;
+}
+
+#amenities ul {
+  list-style: none;
+  padding: 0;
+}
+
+#amenities li {
+  font-size: 1.2em;
+  margin: 15px 0;
+  padding: 10px;
+  background-color: rgba(255, 255, 255, 0.1);
+  border-left: 5px solid #f9c74f;
+  transition: background 0.3s ease;
+}
+
+#amenities li:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+  cursor: pointer;
+}
+
+/* ========= Responsive Design ========= */
+@media (max-width: 768px) {
+  #about h2 {
+    font-size: 2.2rem;
+  }
+
+  #about p {
+    font-size: 1.1rem;
+  }
+
+  #about .overlay,
+  #rooms .overlay,
+  #amenities .overlay {
+    padding: 40px 20px;
+  }
+
+  .rooms-container {
+    flex-direction: column;
+    align-items: center;
+  }
+  }
+/* ========= Contact Section ========= */
+#contact {
+  background: url('image4.jpg') no-repeat center center/cover;
+  position: relative;
+  min-height: 100vh;
+  padding: 60px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+#contact .overlay {
+  background-color: rgba(0, 0, 0, 0.7); /* Dark transparent overlay */
+  padding: 50px 40px;
+  border-radius: 15px;
+  max-width: 600px;
+  width: 100%;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.6);
+}
+
+#contact h2 {
+  font-size: 2.5em;
+  margin-bottom: 20px;
+  color: #f4d03f;
+  border-bottom: 2px solid #f4d03f;
+  display: inline-block;
+  padding-bottom: 10px;
+}
+
+#contact p {
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+  color: #ddd;
+}
+
+#contact form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+#contact input,
+#contact textarea {
+  padding: 12px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 5px;
+  outline: none;
+  background-color: rgba(255, 255, 255, 0.9);
+  color: #333;
+  resize: none;
+}
+
+#contact button {
+  padding: 12px;
+  background-color: #f4d03f;
+  border: none;
+  font-weight: bold;
+  font-size: 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+  color: #000;
+  transition: background 0.3s ease;
+}
+
+#contact button:hover {
+  background-color: #e1bb14;
+}
+
+/* ========= Responsive ========= */
+@media (max-width: 768px) {
+  #contact .overlay {
+    padding: 30px 20px;
+  }
+
+  #contact h2 {
+    font-size: 2rem;
+  }
+}
+/* ========= Footer ========= */
+footer {
+  background-color: #222; /* Plain dark background */
+  color: #ddd;
+  text-align: center;
+  padding: 20px 15px;
+  font-size: 0.95rem;
+  border-top: 1px solid #444;
+}
+
+footer p {
+  margin: 0;
+  letter-spacing: 0.5px;
+}
+
+footer p span {
+  color: #f4d03f;
+  font-weight: bold;
+}
+
+/* Optional hover effect if links are added later */
+footer a {
+  color: #f4d03f;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+footer a:hover {
+  color: #fff;
+}
+/* ========= Restaurant Section ========= */
+#restaurant {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 20px;
+  overflow: hidden;
+  text-align: center;
+  color: #fff;
+}
+
+/* Background Video */
+#restaurant .bg-video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+}
+
+/* Overlay Content */
+#restaurant .overlay {
+  background: rgba(0, 0, 0, 0.6);
+  padding: 50px 30px;
+  border-radius: 15px;
+  max-width: 900px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.6);
+}
+
+#restaurant h2 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  color: #f4d03f;
+  border-bottom: 2px solid #f4d03f;
+  display: inline-block;
+  padding-bottom: 10px;
+}
+
+#restaurant p {
+  font-size: 1.3rem;
+  line-height: 1.7;
+  margin-bottom: 30px;
+}
+
+#restaurant img {
+  width: 100%;
+  max-width: 800px;
+  border-radius: 12px;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.5);
+  transition: transform 0.3s ease;
+}
+
+#restaurant img:hover {
+  transform: scale(1.02);
+}
+
+/* ========= Responsive Design ========= */
+@media (max-width: 768px) {
+  #restaurant h2 {
+    font-size: 2.2rem;
+  }
+
+  #restaurant p {
+    font-size: 1.1rem;
+  }
+
+  #restaurant .overlay {
+    padding: 40px 20px;
+  }
+}
+/* Restaurant Layout Enhancements */
+.menu-cards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.menu-card {
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  overflow: hidden;
+  width: 280px;
+  text-align: center;
+  padding-bottom: 20px;
+  transition: transform 0.3s ease, background 0.3s ease;
+  backdrop-filter: blur(10px);
+}
+
+.menu-card:hover {
+  transform: translateY(-8px);
+  background-color: rgba(255, 255, 255, 0.15);
+}
+
+.menu-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-bottom: 4px solid #f4d03f;
+}
+
+.menu-card h3 {
+  color: #f4d03f;
+  font-size: 1.5rem;
+  margin-top: 15px;
+}
+
+.menu-card p {
+  font-size: 1rem;
+  margin: 10px 20px 20px;
+  color: #f5f5f5;
+}
+
+.order-btn {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 10px 20px;
+  background-color: #f4d03f;
+  color: #000;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 5px;
+  transition: background 0.3s ease;
+}
+
+.order-btn:hover {
+  background-color: #e1bb14;
+  color: #000;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .menu-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .menu-card {
+    width: 90%;
+  }
+}
+.restaurant-banner {
+  width: 100%;
+  height: 300px; /* Adjust height as needed */
+  object-fit: cover;
+  border-radius: 10px;
+  margin-top: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+}
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f4f4f4;
+  color: #000000;
+}
+
+.hero {
+  position: relative;
+  height: 60vh;
+  overflow: hidden;
+}
+
+.background-video {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.overlay-text {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  color: white;
+  padding-top: 10%;
+  background-color: rgba(0, 0, 0, 0.4);
+  height: 100%;
+}
+
+.reservation-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  min-height: 100vh; /* Full height */
+  padding: 2rem;
+  margin: 0 auto;
+}
+.reservation-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  width: 100%;
+  max-width: 500px;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.2);
+}
+
+.reservation-form label {
+  display: block;
+  margin-bottom: 1rem;
+    color: #ADD8E6;
+}
+
+.reservation-form input,
+.reservation-form select,
+.reservation-form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.reservation-form button {
+  background-color: #007B5E;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.room-gallery {
+  text-align: center;
+  padding: 40px;
+}
+
+.gallery img {
+  width: 30%;
+  margin: 10px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+.gallery {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.room {
+  max-width: 250px;
+}
+.room img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.room p {
+  margin-top: 8px;
+  font-weight: bold;
+}
+
+.map-section {
+  padding: 2rem;
+  background-color: #fff;
+  text-align: center;
+}
+
+footer {
+  background: #222;
+  color: #ccc;
+  text-align: center;
+  padding: 1rem;
+}
+/* Background video container */
+.multi-video-bg {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  z-index: -1;
+  overflow: hidden;
+  background: black;
+}
+
+/* Each video stays its original size */
+.multi-video-bg video {
+  flex: 1;
+  object-fit: contain;
+  height: 100%;
+  width: auto;
+}
+
+/* Overlay text styles */
+.overlay-text {
+  position: relative;
+  text-align: center;
+  color: white;
+  padding: 5rem 1rem 2rem;
+  background-color: rgba(0, 0, 0, 0.4);
+}
+.gallery-page {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-image: url('gall.jpg'); /* Your background image */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  color: #fff;
+}
+
+
+header {
+  background-color: #333;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+.facility-gallery {
+  padding: 40px;
+  text-align: center;
+  background-color: #f4f4f4;
+}
+
+.facility-gallery h2 {
+  margin-bottom: 30px;
+}
+
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.facility {
+  max-width: 250px;
+}
+
+.facility img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.facility p {
+  margin-top: 8px;
+  font-weight: bold;
+}
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Base body style */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #fff;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+  background: #000; /* fallback color */
+}
+
+/* ===== Business Section ===== */
+#business {
+  position: relative;
+  min-height: 100vh;
+  background: url('bussines.jpg') no-repeat center center fixed;
+  background-size: cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+/* Dark overlay */
+#business .overlay {
+  background: rgba(0, 0, 0, 0.7);
+  padding: 40px;
+  border-radius: 12px;
+  max-width: 900px;
+  width: 100%;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+    color: #fff; /* Make sure text is white */
+}
+
+/* Headline */
+#business h2 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+  border-bottom: 2px solid #fff;
+  display: inline-block;
+  padding-bottom: 10px;
+    padding-bottom: 10px
+}
+
+/* Paragraph */
+#business p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+/* Inner image: small & centered */
+#business img {
+  width: 50%; /* Adjust as needed */
+  max-width: 400px;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+  transition: transform 0.3s ease;
+  display: block;
+  margin: 0 auto;
+}
+
+#business img:hover {
+  transform: scale(1.02);
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+  #business h2 {
+    font-size: 2rem;
+  }
+
+  #business p {
+    font-size: 1rem;
+  }
+
+  #business img {
+    width: 80%;
+  }
+
+  #business .overlay {
+    padding: 30px 20px;
+  }
+}
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body base */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #fff;
+  overflow-x: hidden;
+}
+
+/* ====== Parking Section ====== */
+#parking {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  overflow: hidden;
+  padding: 60px 20px;
+}
+
+/* Video background */
+#parking .bg-video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+}
+
+/* Overlay card */
+#parking .overlay {
+  background: rgba(0, 0, 0, 0.7);
+  padding: 40px;
+  border-radius: 12px;
+  max-width: 900px;
+  width: 100%;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+}
+
+/* Heading */
+#parking h2 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+  border-bottom: 2px solid #fff;
+  display: inline-block;
+  padding-bottom: 10px;
+}
+
+/* Paragraph */
+#parking p {
+  font-size: 1.2rem;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+/* Image */
+#parking img {
+  width: 50%;
+  max-width: 400px;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+  transition: transform 0.3s ease;
+  display: block;
+  margin: 0 auto;
+}
+
+#parking img:hover {
+  transform: scale(1.02);
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+  #parking h2 {
+    font-size: 2rem;
+  }
+
+  #parking p {
+    font-size: 1rem;
+  }
+
+  #parking img {
+    width: 80%;
+  }
+
+  #parking .overlay {
+    padding: 30px 20px;
+  }
+}
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body base */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #fff;
+  overflow-x: hidden;
+}
+
+/* ===== Reviews Section ===== */
+#reviews {
+  position: relative;
+  min-height: 100vh;
+  background: url('review.jpg') no-repeat center center fixed;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 20px;
+  text-align: center;
+  overflow: hidden;
+}
+
+/* Overlay Card */
+#reviews .overlay {
+  background: rgba(0, 0, 0, 0.7);
+  padding: 50px 40px;
+  border-radius: 12px;
+  max-width: 800px;
+  width: 100%;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+}
+
+#reviews h2 {
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+  letter-spacing: 1px;
+  border-bottom: 2px solid #f4d03f;
+  display: inline-block;
+  padding-bottom: 10px;
+}
+
+/* Reviews Blockquote */
+#reviews blockquote {
+  font-size: 1.2rem;
+  line-height: 1.6;
+  margin: 20px auto;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 20px;
+  border-left: 5px solid #f4d03f;
+  border-radius: 8px;
+  max-width: 600px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  font-style: italic;
+  transition: transform 0.3s ease;
+}
+
+#reviews blockquote:hover {
+  transform: translateY(-5px);
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+  #reviews h2 {
+    font-size: 2rem;
+  }
+
+  #reviews blockquote {
+    font-size: 1rem;
+    padding: 15px;
+  }
+
+  #reviews .overlay {
+    padding: 30px 20px;
+  }
+}
+
+

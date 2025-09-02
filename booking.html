@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Hotel Reservation | Modesty Hotel</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Background Video -->
+<!-- Multiple Background Videos -->
+<div class="multi-video-bg">
+  <video autoplay muted loop>
+    <source src="reserve.mp4" type="video/mp4" />
+  </video>
+  <video autoplay muted loop>
+    <source src="reserve2.mp4" type="video/mp4" />
+  </video>
+  <video autoplay muted loop>
+    <source src="reserve3.mp4" type="video/mp4" />
+  </video>
+  <video autoplay muted loop>
+    <source src="reserve4.mp4" type="video/mp4" />
+  </video>
+</div>
+
+<!-- Overlay Text -->
+<div class="overlay-text">
+  <h1>Book Your Stay at Modesty Hotel</h1>
+  <p>Experience comfort, luxury, and peace of mind.</p>
+</div>
+
+
+  <!-- Reservation Form -->
+  <section class="reservation-section">
+    <h2>Make a Reservation</h2>
+    <form class="reservation-form">
+      <label>Check-in Date:
+        <input type="date" required>
+      </label>
+
+      <label>Check-out Date:
+        <input type="date" required>
+      </label>
+
+      <label>Number of Guests:
+        <select required>
+          <option value="">Select</option>
+          <option>1</option>
+          <option>2</option>
+          <option>3</option>
+          <option>4+</option>
+        </select>
+      </label>
+
+      <label>Room Type:
+        <select required>
+          <option value="">Select</option>
+          <option>Standard Room</option>
+          <option>Deluxe Room</option>
+          <option>Executive Suite</option>
+        </select>
+      </label>
+
+      <label>Special Requests:
+        <textarea rows="3" placeholder="Any additional requests..."></textarea>
+      </label>
+
+      <label>Full Name:
+        <input type="text" required>
+      </label>
+
+      <label>Email Address:
+        <input type="email" required>
+      </label>
+
+      <label>Phone Number:
+        <input type="tel" required>
+      </label>
+
+      <button type="submit">Book Now</button>
+    </form>
+  </section>
+
+  <!-- Room Gallery -->
+<section class="room-gallery">
+  <h2>Our Rooms</h2>
+  <div class="gallery">
+    <div class="room">
+      <img src="standard.jpg" alt="Standard Room">
+      <p>Standard Room</p>
+    </div>
+    <div class="room">
+      <img src="deluxa.jpg" alt="Deluxe Room">
+      <p>Deluxe Room</p>
+    </div>
+    <div class="room">
+      <img src="exec.jpg" alt="Executive Suite">
+      <p>Executive Suite</p>
+    </div>
+  </div>
+</section>
+
+
+  <!-- Google Map -->
+  <section class="map-section">
+    <h2>Find Us</h2>
+    <iframe
+      src="https://www.google.com/maps/embed?pb=..."
+      width="100%"
+      height="300"
+      style="border:0;"
+      allowfullscreen=""
+      loading="lazy"></iframe>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Modesty Hotel | Contact: info@modestyhotel.com | +234-000-000-0000</p>
+  </footer>
+
+</body>
+</html>
